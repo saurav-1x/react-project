@@ -47,12 +47,7 @@
     "level": 82,
     "icon": "node"
   },
-  {
-    "name": "Express",
-    "category": "Backend",
-    "level": 80,
-    "icon": "server"
-  },
+  
   {
     "name": "SQL",
     "category": "Database",
